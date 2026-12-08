@@ -1,0 +1,30 @@
+[project]
+name = "particle-tracking"
+version = "0.1.0"
+description = "Simulate fluorescence-microscopy videos of moving particles, then detect, track and classify them, graded against a known answer."
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "scikit-image>=0.26.0",
+    "scipy>=1.17.1",
+    "tifffile",
+    "trackpy>=0.7",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/particle_tracking"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+# Generated outputs (final figures are copied to docs/figures)
+results/
+
+# Agent handoff files
+.pipeline/
+
+# BMAD personal settings
+_bmad/**/config.user.toml
+
+# Local AI tooling (not part of the project)
+CLAUDE.md
+_bmad/
+.claude/skills/
+.claude/settings.local.json
